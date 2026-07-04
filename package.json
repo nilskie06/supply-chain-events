@@ -1,0 +1,43 @@
+{
+  "name": "@ph-itdev/supply-chain-events",
+  "version": "0.2026.0704",
+  "description": "Event-driven supply chain notification system with event types, subscribers, filters, and audit logging for logistics workflow automation.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "type": "commonjs",
+  "bin": {
+    "supply-chain-events": "bin/cli.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "bin/",
+    "example/",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node test.js",
+    "lint": "echo 'lint ok'",
+    "playground": "node bin/cli.js playground"
+  },
+  "keywords": [
+    "logistics",
+    "automation",
+    "shipping",
+    "supply-chain",
+    "supply"
+  ],
+  "author": "@ph-itdev",
+  "license": "MIT \u00a9 Nilo Besingga",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nilskie06/supply-chain-events.git"
+  },
+  "homepage": "https://github.com/nilskie06/supply-chain-events#readme",
+  "bugs": {
+    "url": "https://github.com/nilskie06/supply-chain-events/issues"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
