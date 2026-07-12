@@ -1,6 +1,6 @@
 {
   "name": "@ph-itdev/supply-chain-events",
-  "version": "0.2026.705",
+  "version": "0.2026.706",
   "description": "Event-driven supply chain notification system with event types, subscribers, filters, and audit logging for logistics workflow automation.",
   "main": "index.js",
   "types": "index.d.ts",

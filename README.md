@@ -28,6 +28,10 @@ MIT
 
 ## Changelog
 
+### v0.2026.706 (2026-07-12)
+- Added default parameters
+- Daily auto-update
+
 ### v0.2026.705 (2026-07-11)
 - Added input validation
 - Daily auto-update
